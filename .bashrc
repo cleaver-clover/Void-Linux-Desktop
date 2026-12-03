@@ -21,3 +21,7 @@ PS1='\u @ \w >> '
 export PATH="$PATH:$HOME/.local/bin" # needed for appman
 export PATH="$PATH:$HOME/.cago/bin" # needed for cargo (rust) 
 source $HOME/.openfoam/OpenFOAM-v2506/etc/bashrc #OpenFOAM
+
+# bun
+export BUN_INSTALL="/tmp/reflex-ui-runtime/bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

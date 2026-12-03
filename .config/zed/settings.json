@@ -7,6 +7,38 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "mistral-vibe": {
+      "type": "registry"
+    },
+    "codex-acp": {
+      "default_config_options": {
+        "collaboration_mode": "default",
+        "reasoning_effort": "medium",
+        "mode": "workspace-write"
+      },
+      "type": "registry"
+    }
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "dock": "right",
+    "default_profile": "write",
+    "default_model": {
+      "provider": "ollama",
+      "model": "qwen2.5-coder:7b",
+      "enable_thinking": false
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "language_models": {
+    "ollama": {
+      
+    }
+  },
   "base_keymap": "VSCode",
   "soft_wrap": "editor_width",
   "minimap": {
